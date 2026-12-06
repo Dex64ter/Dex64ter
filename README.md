@@ -24,7 +24,7 @@ I build **domain-heavy systems** in **healthcare, social assistance and early ch
 
 - 🧭 **Tech Lead** at **Medsafe Brasil**, leading a team of 3–6 devs and defining front-end architecture
 - 🏛️ Technical representative of **Piauí Primeira Infância**, a statewide program, coordinating a team of 5–8 people
-- ☁️ Trainee at **Chain Labs / Chain Tecnologia**, growing in the **ServiceNow** ecosystem
+- ☁️ Trainee at **Chain Tecnologia**, growing in the **ServiceNow** ecosystem
 - 🎓 B.Sc. in Computer Science (**UFPI**) · MBA in Software Engineering (**USP Esalq**)
 - 🌎 English **C2** · French (basic)
 
